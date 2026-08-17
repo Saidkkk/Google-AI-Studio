@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arabic: 'Cairo', system-ui, -apple-system, sans-serif;
+    --font-quran: 'Amiri', 'Scheherazade New', serif;
+    --bento-forest: #0D3B2E;
+    --bento-dark-teal: #264653;
+    --bento-teal: #2A9D8F;
+    --bento-gold: #E9C46A;
+    --bento-ochre: #B8860B;
+  }
+}
+
+body {
+  font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #F3F4F6;
+}
+
+.dark body {
+  background-color: #0b1412;
+}
+
+.font-quran {
+  font-family: 'Amiri', 'Scheherazade New', serif;
+  line-height: 2.2;
+}
+
+.font-scheherazade {
+  font-family: 'Scheherazade New', 'Amiri', serif;
+}
+
+/* Bento card specific utilities */
+.bento-card {
+  border-radius: 1.75rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(42, 157, 143, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(42, 157, 143, 0.6);
+}
+
+/* Tajweed annotation colors */
+.tajweed-ghunnah { color: #16a34a; font-weight: bold; }
+.tajweed-idgham { color: #2563eb; font-weight: bold; }
+.tajweed-iqlab { color: #d97706; font-weight: bold; }
+.tajweed-qalqalah { color: #dc2626; font-weight: bold; }
+.tajweed-madd { color: #9333ea; font-weight: bold; }
+.tajweed-ikhfa { color: #0891b2; font-weight: bold; }
+
+/* Print styling for PDF export */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .print-shadow-none {
+    box-shadow: none !important;
+  }
+}
+

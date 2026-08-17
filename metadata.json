@@ -1,0 +1,6 @@
+{
+  "name": "Al-Furqan Quran Memorization Center | مجمع الفرقان لتحفيظ القرآن",
+  "description": "منصة إلكترونية شاملة لتحفيظ القرآن الكريم بحلقات تفاعلية، تقييم متقدم، لوحات تحكم للمعلمين والطلاب وأولياء الأمور، ومكتبة رقمية وخطط حفظ ذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
